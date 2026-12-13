@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사진 | 장혜진</title>
+  <meta name="claude:search" content="한성대학교 ICT융합디자인학과 학생 장혜진의 개인 프로필 홈페이지입니다. 흰 바탕에 검정 한 가지 색, 가운데 ㅈㅎㅈ 로고와 드롭다운 메뉴로 자기소개, 관심사, 하는 일, 사진, 학과소개, 시간표, 회원가입 페이지를 오갑니다. 웹프로그래밍 기말과제 사이트입니다.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page-photo">
+  <header id="top">
+    <nav class="menu" aria-label="주 메뉴">
+      <div class="drop current">
+        <button class="drop-btn" type="button" aria-expanded="false" aria-controls="m-about">ABOUT</button>
+        <ul class="drop-menu" id="m-about"><li><a href="about.html">자기소개</a></li><li><a href="interest.html">관심사</a></li><li><a href="career.html">하는 일</a></li><li><a href="photo.html" aria-current="page">사진</a></li></ul>
+      </div>
+      <div class="drop">
+        <button class="drop-btn" type="button" aria-expanded="false" aria-controls="m-college">COLLEGE</button>
+        <ul class="drop-menu" id="m-college"><li><a href="department.html">학과소개</a></li><li><a href="timetable.html">시간표</a></li><li><a href="https://www.hansung.ac.kr/" target="_blank" rel="noopener">학교 홈페이지</a></li></ul>
+      </div>
+      <p class="crumb">사진</p>
+    </nav>
+    <a class="logo" href="index.html" aria-label="홈으로 이동">
+      <svg viewBox="0 0 330 112" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M18 25H92 M55 28L18 91 M55 28L92 91"/><path d="M165 10V23 M128 32H202"/><circle cx="165" cy="73" r="27"/><path d="M238 25H312 M275 28L238 91 M275 28L312 91"/></svg>
+    </a>
+    <a class="join" href="signup.html">회원가입</a>
+  </header>
+  <main>
+    <div class="heading"><small>About</small><h1>사진</h1></div>
+    <section class="gallery">
+      <figure><button class="photo" type="button"><img src="assets/gallery-01.webp" alt="바닷속 스노클링" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-02.webp" alt="수영장에서" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-03.webp" alt="해변의 풍경" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-04.webp" alt="일상 셀카" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-05.webp" alt="노을이 지는 바다" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-06.webp" alt="숲길 산책" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-07.webp" alt="도시 여행" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-08.webp" alt="고양이와 함께" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-09.webp" alt="졸업전시 단체 사진" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-10.webp" alt="웹프로그래밍 교재" loading="lazy"></button></figure>
+      <figure><button class="photo" type="button"><img src="assets/gallery-11.webp" alt="도시의 야경" loading="lazy"></button></figure>
+    </section>
+    <dialog id="viewer" aria-label="사진 크게 보기">
+      <button id="closePhoto" type="button" aria-label="닫기">×</button>
+      <img id="largePhoto" alt="">
+      <div class="viewer-bar">
+        <button id="prevPhoto" type="button" aria-label="이전 사진">←</button>
+        <button id="nextPhoto" type="button" aria-label="다음 사진">→</button>
+      </div>
+    </dialog>
+  </main>
+  <button id="toTop" type="button" aria-label="맨 위로">↑</button>
+  <footer>
+    <span>©2026 JANG HYE JIN · 2305004</span>
+    <span class="links"><a href="https://www.instagram.com/sung_hhh/" target="_blank" rel="noopener">(INSTAGRAM)</a> <a href="https://www.hansung.ac.kr/" target="_blank" rel="noopener">(HANSUNG)</a></span>
+  </footer>
+</body>
+</html>

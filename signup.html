@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>회원가입 | 장혜진</title>
+  <meta name="claude:search" content="한성대학교 ICT융합디자인학과 학생 장혜진의 개인 프로필 홈페이지입니다. 흰 바탕에 검정 한 가지 색, 가운데 ㅈㅎㅈ 로고와 드롭다운 메뉴로 자기소개, 관심사, 하는 일, 사진, 학과소개, 시간표, 회원가입 페이지를 오갑니다. 웹프로그래밍 기말과제 사이트입니다.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page-signup">
+  <header id="top">
+    <nav class="menu" aria-label="주 메뉴">
+      <div class="drop">
+        <button class="drop-btn" type="button" aria-expanded="false" aria-controls="m-about">ABOUT</button>
+        <ul class="drop-menu" id="m-about"><li><a href="about.html">자기소개</a></li><li><a href="interest.html">관심사</a></li><li><a href="career.html">하는 일</a></li><li><a href="photo.html">사진</a></li></ul>
+      </div>
+      <div class="drop">
+        <button class="drop-btn" type="button" aria-expanded="false" aria-controls="m-college">COLLEGE</button>
+        <ul class="drop-menu" id="m-college"><li><a href="department.html">학과소개</a></li><li><a href="timetable.html">시간표</a></li><li><a href="https://www.hansung.ac.kr/" target="_blank" rel="noopener">학교 홈페이지</a></li></ul>
+      </div>
+      
+    </nav>
+    <a class="logo" href="index.html" aria-label="홈으로 이동">
+      <svg viewBox="0 0 330 112" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M18 25H92 M55 28L18 91 M55 28L92 91"/><path d="M165 10V23 M128 32H202"/><circle cx="165" cy="73" r="27"/><path d="M238 25H312 M275 28L238 91 M275 28L312 91"/></svg>
+    </a>
+    <a class="join" href="signup.html" aria-current="page">회원가입</a>
+  </header>
+  <main>
+    <div class="heading"><small>Join</small><h1>회원가입</h1></div>
+    <form id="signup" class="form" novalidate>
+      <label>이름 <em>*</em><input name="name" type="text" required placeholder="이름 입력"></label>
+      <div>
+        <label for="email-id">이메일 <em>*</em></label>
+        <div class="email-fields">
+          <input id="email-id" name="emailId" type="text" inputmode="email" autocapitalize="none" spellcheck="false" required pattern="[^@\s]+" placeholder="이메일 아이디">
+          <div>
+            <select name="emailDomain" aria-label="이메일 도메인" required>
+              <option value="" selected disabled>도메인 선택</option>
+              <option>gmail.com</option>
+              <option>naver.com</option>
+              <option>daum.net</option>
+              <option>kakao.com</option>
+              <option value="custom">직접 입력</option>
+            </select>
+            <input class="custom-domain" name="customDomain" type="text" inputmode="url" autocapitalize="none" spellcheck="false" aria-label="이메일 도메인 직접 입력" placeholder="example.com" pattern="(?:[A-Za-z0-9](?:[A-Za-z0-9\x2D]*[A-Za-z0-9])?\.)+[A-Za-z]{2,}" hidden disabled>
+          </div>
+        </div>
+      </div>
+      <label>휴대폰 번호<input name="phone" type="tel" autocomplete="tel-national" placeholder="010-0000-0000" pattern="010-[0-9]{4}-[0-9]{4}"></label>
+      <label>비밀번호 <em>*</em><input id="password" name="password" type="password" required minlength="8" placeholder="8자 이상, 영문+숫자"></label>
+      <small id="strength" aria-live="polite">비밀번호를 입력해 주세요.</small>
+      <label>비밀번호 확인 <em>*</em><input id="password2" name="password2" type="password" required placeholder="한 번 더 입력"></label>
+      <small id="match" aria-live="polite"></small>
+      <label>생년월일<input type="date" name="birthday"></label>
+      <fieldset>
+        <legend>성별</legend>
+        <label><input type="radio" name="gender" value="남성"> 남성</label>
+        <label><input type="radio" name="gender" value="여성"> 여성</label>
+      </fieldset>
+      <fieldset>
+        <legend>회원 유형 <em>*</em></legend>
+        <label><input type="radio" name="role" value="학생" required> 학생</label>
+        <label><input type="radio" name="role" value="직장인"> 직장인</label>
+        <label><input type="radio" name="role" value="기타"> 기타</label>
+      </fieldset>
+      <fieldset>
+        <legend>관심 분야 (복수 선택)</legend>
+        <label><input type="checkbox" name="interest" value="개발"> 개발</label>
+        <label><input type="checkbox" name="interest" value="디자인"> 디자인</label>
+        <label><input type="checkbox" name="interest" value="여행"> 여행</label>
+        <label><input type="checkbox" name="interest" value="게임"> 게임</label>
+        <label><input type="checkbox" name="interest" value="맛집"> 맛집</label>
+      </fieldset>
+      <small id="interestCount" aria-live="polite">선택한 관심 분야: 0개</small>
+      <label>가입 경로
+        <select id="source" name="source">
+          <option value="">선택</option>
+          <option>학교</option><option>SNS</option><option>지인 추천</option><option>기타</option>
+        </select>
+      </label>
+      <small id="selection" aria-live="polite"></small>
+      <label>자기소개<textarea id="intro" name="intro" rows="4" maxlength="200" placeholder="간단한 자기소개 (200자 이내)"></textarea></label>
+      <small id="introCount" aria-live="polite">0 / 200자</small>
+      <div class="actions">
+        <button class="button fill" type="submit">가입하기</button>
+      </div>
+      <p id="result" role="status"></p>
+    </form>
+  </main>
+  <button id="toTop" type="button" aria-label="맨 위로">↑</button>
+  <footer>
+    <span>©2026 JANG HYE JIN · 2305004</span>
+    <span class="links"><a href="https://www.instagram.com/sung_hhh/" target="_blank" rel="noopener">(INSTAGRAM)</a> <a href="https://www.hansung.ac.kr/" target="_blank" rel="noopener">(HANSUNG)</a></span>
+  </footer>
+</body>
+</html>
